@@ -1,0 +1,41 @@
+# Ishtar Dark for GXTerm, ported from doki-theme for VS Code.
+name = "Ishtar Dark"
+base = "dark"
+accent = "#f5c443"
+
+[ui]
+window = "#110f10"
+sidebar = "#0d0b0c"
+panel = "#191718"
+text = "#c2c2c2"
+# doki's description gold (#866e45), lightened to stay readable on panels.
+muted = "#a38654"
+
+[status]
+ok = "#42e66c"
+warning = "#efa554"
+error = "#ff5555"
+
+[labels]
+red = "#ff5555"
+orange = "#db974d"
+yellow = "#f5c443"
+green = "#42e66c"
+teal = "#75d7ec"
+# doki's key blue (#357fbf), lightened to stay readable on panels.
+blue = "#4a93d3"
+purple = "#9b6bdf"
+pink = "#e356a7"
+
+[terminal]
+background = "#110f10"
+foreground = "#cccccc"
+cursor = "#f5c443"
+selection = "#553919"
+# black, red, green, yellow, blue, magenta, cyan, white; then the bright ones.
+# doki has red and magenta the other way round (pink errors). Here red is red.
+# Both blues are the bold blue VS Code shows for prompt paths; doki's own is purple.
+ansi = [
+    "#2b2628", "#e64747", "#42e66c", "#efa554", "#3b8eea", "#e356a7", "#75d7ec", "#c2c2c2",
+    "#7c7c82", "#ff5555", "#7df09a", "#f5c443", "#3b8eea", "#f07cc0", "#86dbfd", "#f8f8f2",
+]
